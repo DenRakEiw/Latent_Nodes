@@ -44,10 +44,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/ComfyUI-Latent-Color-Tools"
-Repository = "https://github.com/yourusername/ComfyUI-Latent-Color-Tools"
-Issues = "https://github.com/yourusername/ComfyUI-Latent-Color-Tools/issues"
-Documentation = "https://github.com/yourusername/ComfyUI-Latent-Color-Tools#readme"
+Homepage = "https://github.com/DenRakEiw/Latent_Nodes"
+Repository = "https://github.com/DenRakEiw/Latent_Nodes"
+Issues = "https://github.com/DenRakEiw/Latent_Nodes/issues"
+Documentation = "https://github.com/DenRakEiw/Latent_Nodes#readme"
 
 [tool.setuptools.packages.find]
 where = ["."]
@@ -62,3 +62,7 @@ python_version = "3.8"
 warn_return_any = true
 warn_unused_configs = true
 disallow_untyped_defs = true
+
+[tool.comfy]
+PublisherId = "denrakeiw"
+DisplayName = "ComfyUI Latent Color Tools"

@@ -34,7 +34,7 @@ Complete image adjustment suite working in latent space:
 
 2. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/ComfyUI-Latent-Color-Tools.git
+   git clone https://github.com/DenRakEiw/Latent_Nodes
    ```
 
 3. Install dependencies:
@@ -162,7 +162,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 If you encounter any issues or have questions:
-1. Check the [Issues](https://github.com/yourusername/ComfyUI-Latent-Color-Tools/issues) page
+1. Check the [Issues](https://github.com/DenRakEiw/Latent_Nodes/issues) page
 2. Create a new issue with detailed description
 3. Include your ComfyUI version and error logs
 
