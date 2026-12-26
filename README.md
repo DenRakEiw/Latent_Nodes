@@ -1,5 +1,7 @@
 # ComfyUI Latent Color Tools
 
+> 📦 **Also part of [DenRakEiw_Nodes](https://github.com/DenRakEiw/DenRakEiw_Nodes)**, my complete node pack. There the nodes carry the suffix `*DRE`, so both can be installed side by side.
+
 A collection of powerful nodes for color manipulation and image adjustments directly in the latent space, providing faster and more efficient processing compared to traditional image-based operations.
 
 ## 🚀 Features
